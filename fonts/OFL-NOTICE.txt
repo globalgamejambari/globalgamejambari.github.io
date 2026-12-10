@@ -1,0 +1,8 @@
+Self-hosted fonts included in this directory are licensed under the SIL Open Font License, Version 1.1 (OFL-1.1):
+
+- Pixelify Sans (Variable) — Copyright 2023 The Pixelify Sans Project Authors (SIL OFL 1.1)
+- Plus Jakarta Sans (Variable) — Copyright 2020 The Plus Jakarta Sans Project Authors (SIL OFL 1.1)
+- JetBrains Mono (Variable) — Copyright 2020 JetBrains s.r.o. (SIL OFL 1.1)
+
+Source packages: @fontsource-variable/pixelify-sans, @fontsource-variable/plus-jakarta-sans, @fontsource-variable/jetbrains-mono.
+Full license text: https://openfontlicense.org/
